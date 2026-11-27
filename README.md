@@ -1,79 +1,55 @@
 # Anthony Caban
 
-**Junior Software Engineer | Python Backend Developer**  
-Full-Stack Software Development Graduate · Puerto Rico  
-[LinkedIn](https://www.linkedin.com/in/anthony-caban-melendez-357a4744b/) · [GitHub repositories](https://github.com/anthocab2?tab=repositories)
+**Junior Software Engineer · Python Backend**
 
-I build software to solve problems in data processing, backend workflows, and developer tooling. I graduated from **Holberton Coding School Puerto Rico** and focus on Python, testable systems, and clear technical decisions.
+Full-Stack Software Development graduate · Puerto Rico
 
-## Featured projects
+[LinkedIn](https://www.linkedin.com/in/anthony-caban-melendez-357a4744b/) · [Public repositories](https://github.com/anthocab2?tab=repositories)
 
-### [Centauro Bridge](https://github.com/anthocab2/Centauro-Bridge) · Public
+I build software for traceable data workflows and developer tools. My focus is Python, backend development, debugging, and testing.
 
-**Problem:** Collecting market data is not enough when researchers need to verify its origin, preserve it, and reproduce an analysis.
+## Selected projects
 
-**Solution:** A Python application for data ingestion, MongoDB Atlas persistence, provenance checks, saved research cases, and descriptive analysis. It adapts selected components from the private Centauro Atlas Bridge engine, with [documented source history](https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/project-story.md).
+### 01 · [Centauro Bridge](https://github.com/anthocab2/Centauro-Bridge)
 
-**Skills demonstrated:** Python · Data ingestion · MongoDB Atlas · Validation · Reproducibility
+**Public source · Main project**
 
-### [Auren — My Programming Language Project](https://github.com/anthocab2/auren-lang) · Public
+Research data needs a verifiable origin and a reusable history. Centauro Bridge combines market-data ingestion, provenance checks, saved research cases, and descriptive analysis in a Python application.
 
-I created Auren to explore programming-language design through a real implementation. It is designed around clear English syntax, general-purpose programming fundamentals, and a long-term specialization in **2D game development**.
+- **Engineering:** Python, Streamlit, MongoDB Atlas, data validation, and persistence.
+- **Explore:** [Architecture](https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/architecture.md) · [Source history](https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/project-story.md).
+- **Scope:** The public Streamlit application includes a labeled synthetic example. Live data requires private credentials; the newer React/FastAPI beta remains local.
 
-The current Python prototype implements a lexer, recursive-descent parser, abstract syntax tree (AST), operator precedence, source-location errors, and automated tests. **Program execution, the command-line interface, and 2D game capabilities are still planned.**
+### 02 · [Auren](https://github.com/anthocab2/auren-lang)
 
-**Skills demonstrated:** Python · Language design · Parsing · Data structures · Automated testing
+**Public source · Executable numeric language core**
 
-### PEGazu — An Independent Research Idea · Private
+An experimental language implemented in Python: source code passes through a lexer, parser/AST, and numeric interpreter, exposed through a CLI.
 
-I started PEGazu to explore whether reliable market-data infrastructure could eventually support an **AI-assisted quantitative research system**. What began as an interest in financial mathematics and market behavior evolved into a more rigorous first step: building a reproducible laboratory for **testing hypotheses against market data before considering strategy generation or automation**.
+- **Engineering:** Parsing, operator precedence, source-location errors, and automated tests.
+- **Try:** [`health.aur`](https://github.com/anthocab2/auren-lang/blob/main/examples/health.aur) prints `75`; the README includes execution instructions.
+- **Scope:** Numeric expressions, variables, and output work today. Control flow, functions, graphics, and 2D games remain future work.
 
-The implemented work includes deterministic evidence and dataset versioning, predeclared hypotheses, statistical evaluation, temporal replication, and research history. **The hypotheses tested so far have not met their predeclared support criteria, and those negative results were preserved rather than discarded or reinterpreted.**
+### 03 · AI Collaborative Workspace
 
-There is **no implemented AI strategy generator, automated trading system, or demonstrated profitable strategy**. PEGazu operates independently from Centauro, and its source code remains private.
+**Private · In development · Concept and illustrative prototype**
 
-### Centauro Atlas Bridge · Private
+A project exploring continuity across AI-assisted research and development tasks. The current repository documents architecture and conceptual Chat, Debate, and Studio workflows. These designs are not a finished public application; no public demo is available.
 
-**Problem:** External data ingestion can lose traceability or become difficult to recover after interruptions.
+## Related work
 
-**Solution:** Python infrastructure for bounded extraction, pagination, checkpoints, resumable ingestion, SHA-256 integrity verification, and idempotent storage. Selected engine code was reused in [Centauro Bridge](https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/engine-provenance.json). **Original source remains private.**
+**Centauro Atlas Bridge — private infrastructure:** ingestion, checkpoints, recovery, and integrity verification. Selected components were reused in Centauro Bridge; [their provenance is documented publicly](https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/project-story.md).
 
-## Centauro evidence architecture
+**PEGazu — private research:** reproducible experiments and preserved negative results. No profitable strategy or trading system is claimed.
 
-I designed **Centauro Atlas Bridge** to keep data acquisition and verification separate from research. This is a simplified view of the **private ingestion infrastructure**, not a claim that every source is available in the public app.
+[HBnB — Flask REST API coursework](https://github.com/anthocab2/holbertonschool-hbnb) · [Software Engineering Lab](https://github.com/anthocab2/software-engineering-lab)
 
-```mermaid
-flowchart TD
-    M["Market evidence<br/>Massive API"]
-    D["Documentary evidence<br/>SEC / issuer — bounded cases"]
-    P["Centauro Atlas Bridge<br/>Python ingestion"]
-    V["Provenance & integrity<br/>Hashes · receipts · checkpoints · recovery"]
-    A[("MongoDB Atlas<br/>Preserved evidence")]
-    R["Verified evidence for research"]
-    M --> P
-    D --> P
-    P --> V
-    V --> A
-    A --> R
-```
+## Skills and approach
 
-The [public Centauro Bridge](https://github.com/anthocab2/Centauro-Bridge) reuses selected ingestion components for its **market-data research workflow and local Laboratory**. The private SEC/document recovery path is separate; no performance benchmark or public deployment is implied.
+**Python · Flask · REST APIs · SQL · SQLAlchemy · MongoDB · pytest · unittest · Git · Linux**
 
-**Additional public work:** [HBnB — Flask REST API coursework](https://github.com/anthocab2/holbertonschool-hbnb) · [Software Engineering Lab](https://github.com/anthocab2/software-engineering-lab)
+I define the problem and acceptance criteria, break work into bounded tasks, and verify behavior through tests and review. I use ChatGPT and Codex for planning, implementation support, and debugging; I remain responsible for reviewing changes and checking results.
 
-## Technical skills
+**Holberton Coding School Puerto Rico** — Full-Stack Software Development, Software Engineering Intensive Program. Certificate of Achievement · November 2026.
 
-- **Backend and data:** Python, Flask, REST APIs, SQL, SQLAlchemy, MongoDB Atlas, JSON
-- **Software engineering:** OOP, debugging, data validation, pytest, unittest, Git, Linux/WSL
-- **Full-stack coursework:** C, HTML/CSS, JavaScript, TypeScript, Docker
-
-## Education
-
-**Holberton Coding School Puerto Rico** — Full-Stack Software Development, Software Engineering Intensive Program  
-Certificate of Achievement · November 2026
-
-## How I approach engineering
-
-I start with the problem and acceptance criteria, design a bounded solution, test its behavior, and document what the evidence supports and what remains unfinished.
-
-**Open to entry-level Software Engineer, Python Developer, and Backend Developer opportunities.**
+Open to **Junior Software Engineer / Python Backend Developer** opportunities.
