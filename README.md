@@ -17,7 +17,7 @@ I build software for traceable data workflows and developer tools. My focus is P
 Research data needs a verifiable origin and a reusable history. Centauro Bridge combines market-data ingestion, provenance checks, saved research cases, and descriptive analysis in a Python application.
 
 - **Engineering:** Python, Streamlit, MongoDB Atlas, data validation, and persistence.
-- **Interactive demo:** [Try Centauro Bridge (English)](https://centauro-bridge-demo-completa.lightsong38.chatgpt.site) — an illustrative walkthrough with synthetic data and simulated connections, separate from the real backend.
+- **Interactive demo:** [Try Centauro Bridge](https://centauro-bridge-demo-interactiva.anthonycaban1010.chatgpt.site/) — an illustrative walkthrough with synthetic data and simulated connections, separate from the real backend.
 - **Explore:** [Architecture](https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/architecture.md) · [Source history](https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/project-story.md).
 - **Scope:** The public Streamlit application includes a labeled synthetic example. Live data requires private credentials; the newer React/FastAPI beta remains local.
 
