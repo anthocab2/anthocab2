@@ -23,13 +23,13 @@ Research data needs a verifiable origin and a reusable history. Centauro Bridge 
 
 ### 02 · [Auren](https://github.com/anthocab2/auren-lang)
 
-**Public source · Executable numeric language core**
+**Public source · Experimental programming language**
 
-An experimental language implemented in Python: source code passes through a lexer, parser/AST, and numeric interpreter, exposed through a CLI.
+Auren runs `.aur` files through a lexer, parser and tree-walking interpreter written in Python.
 
-- **Engineering:** Parsing, operator precedence, source-location errors, and automated tests.
-- **Try:** [`health.aur`](https://github.com/anthocab2/auren-lang/blob/main/examples/health.aur) prints `75`; the README includes execution instructions.
-- **Scope:** Numeric expressions, variables, and output work today. Control flow, functions, graphics, and 2D games remain future work.
+- **Today:** Variables, functions, conditions, loops, strings and mutable lists, with source locations and automated CLI tests.
+- **Try:** [`health.aur`](https://github.com/anthocab2/auren-lang/blob/main/examples/health.aur) prints `75`. The repository includes setup instructions.
+- **Research direction:** Compare program versions against explicit rules to catch unintended changes. This is a design goal, not a shipped verifier.
 
 ### 03 · AI Collaborative Workspace
 
