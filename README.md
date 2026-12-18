@@ -1,65 +1,47 @@
 # Anthony Caban
 
-**Junior Software Engineer · Python Backend**
+**Junior Software Engineer · Python Backend** &nbsp; · &nbsp; Puerto Rico &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/anthony-caban-melendez-357a4744b/)
 
-Full-Stack Software Development graduate · Puerto Rico
+I build Python tools for tracing data back to its source and understanding how programs run. I'm open to junior software engineering and backend roles.
 
-[LinkedIn](https://www.linkedin.com/in/anthony-caban-melendez-357a4744b/) · [Public repositories](https://github.com/anthocab2?tab=repositories)
+<img src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png" width="19" height="19" alt=""> Python &nbsp; <img src="https://raw.githubusercontent.com/github/explore/main/topics/flask/flask.png" width="19" height="19" alt=""> Flask &nbsp; <img src="https://raw.githubusercontent.com/github/explore/main/topics/mongodb/mongodb.png" width="19" height="19" alt=""> MongoDB &nbsp; <img src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" width="19" height="19" alt=""> Git &nbsp; <img src="https://raw.githubusercontent.com/github/explore/main/topics/linux/linux.png" width="19" height="19" alt=""> Linux
 
-I build software for traceable data workflows and developer tools. My focus is Python, backend development, debugging, and testing.
+## Featured projects
 
-## Selected projects
+<table>
+<tr>
+<td width="44%" align="center">
+<a href="https://raw.githubusercontent.com/anthocab2/Centauro-Bridge/33f701defd94130a7a97debefdf41e9a92569f91/docs/images/public-streamlit-laboratory-20261126.jpg"><img src="https://raw.githubusercontent.com/anthocab2/Centauro-Bridge/33f701defd94130a7a97debefdf41e9a92569f91/docs/images/public-streamlit-laboratory-20261126.jpg" width="100%" alt="Centauro Bridge laboratory showing results for a synthetic dataset"></a>
+</td>
+<td width="56%">
+<h3><a href="https://github.com/anthocab2/Centauro-Bridge">Centauro Bridge</a></h3>
+<p>A Python and Streamlit app for checking the origin of market data, saving research cases in MongoDB and comparing results.</p>
+<p><a href="https://centauro-bridge-demo-interactiva.anthonycaban1010.chatgpt.site/">Interactive demo</a> · <a href="https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/architecture.md">Architecture</a></p>
+<sub>The demo uses synthetic data and simulated connections.</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<a href="https://raw.githubusercontent.com/anthocab2/auren-lang/a83c9c5c8516365c68514397e876a9f47abe2d65/docs/assets/retry.svg"><img src="https://raw.githubusercontent.com/anthocab2/auren-lang/a83c9c5c8516365c68514397e876a9f47abe2d65/docs/assets/retry.svg" width="100%" alt="Auren CLI output for a repeated reservation request, showing true, true, false and zero remaining units"></a>
+</td>
+<td>
+<h3><a href="https://github.com/anthocab2/auren-lang">Auren</a></h3>
+<p>An experimental language with a parser and interpreter written in Python. The example shows how to retry a reservation without taking an item twice.</p>
+<p><a href="https://github.com/anthocab2/auren-lang/blob/main/examples/retry.aur">Read the example</a> · <a href="https://github.com/anthocab2/auren-lang/blob/main/tests/test_retry_example.py">See the test</a></p>
+</td>
+</tr>
+</table>
 
-### 01 · [Centauro Bridge](https://github.com/anthocab2/Centauro-Bridge)
+<details>
+<summary>More projects and coursework</summary>
 
-**Public source · Main project**
+- [HBnB](https://github.com/anthocab2/holbertonschool-hbnb) · Flask REST API
+- [Girasol StockFlow](https://github.com/anthocab2/girasol-stockflow) · Design for a hotel inventory system
+- [Software Engineering Lab](https://github.com/anthocab2/software-engineering-lab) · Python practice
+- [Python and SQL](https://github.com/anthocab2/holbertonschool-higher_level_programming) · [Back end](https://github.com/anthocab2/holbertonschool-web_back_end) · [Front end](https://github.com/anthocab2/holbertonschool-web_front_end) · [Binary trees](https://github.com/anthocab2/holbertonschool-binary_trees)
 
-Research data needs a verifiable origin and a reusable history. Centauro Bridge combines market-data ingestion, provenance checks, saved research cases, and descriptive analysis in a Python application.
+</details>
 
-- **Engineering:** Python, Streamlit, MongoDB Atlas, data validation, and persistence.
-- **Interactive demo:** [Try Centauro Bridge](https://centauro-bridge-demo-interactiva.anthonycaban1010.chatgpt.site/) — an illustrative walkthrough with synthetic data and simulated connections, separate from the real backend.
-- **Explore:** [Architecture](https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/architecture.md) · [Source history](https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/project-story.md).
-- **Scope:** The public Streamlit application includes a labeled synthetic example. Live data requires private credentials; the newer React/FastAPI beta remains local.
+**Holberton Coding School Puerto Rico** · Full-Stack Software Development · 2026
 
-### 02 · [Auren](https://github.com/anthocab2/auren-lang)
-
-**Public source · Experimental programming language**
-
-Auren runs `.aur` files through a lexer, parser and tree-walking interpreter written in Python.
-
-- **Today:** Variables, functions, conditions, loops, strings and mutable lists, with source locations and automated CLI tests.
-- **Try:** [`health.aur`](https://github.com/anthocab2/auren-lang/blob/main/examples/health.aur) prints `75`. The repository includes setup instructions.
-- **Research direction:** Compare program versions against explicit rules to catch unintended changes. This is a design goal, not a shipped verifier.
-
-### 03 · AI Collaborative Workspace
-
-**Private · In development · Concept and illustrative prototype**
-
-A project exploring continuity across AI-assisted research and development tasks. The current repository documents architecture and conceptual Chat, Debate, and Studio workflows. These designs are not a finished public application; no public demo is available.
-
-## Related work
-
-**Centauro Atlas Bridge — private infrastructure:** ingestion, checkpoints, recovery, and integrity verification. Selected components were reused in Centauro Bridge; [their provenance is documented publicly](https://github.com/anthocab2/Centauro-Bridge/blob/main/docs/project-story.md).
-
-**PEGazu — private research:** reproducible experiments and preserved negative results. No profitable strategy or trading system is claimed.
-
-**[Girasol StockFlow](https://github.com/anthocab2/girasol-stockflow) — project planning:** an inventory workflow concept for hotel operations. Published documentation defines the MVP and validation goals; no running implementation or measured time savings is claimed.
-
-## Learning and coursework
-
-- [Software Engineering Lab](https://github.com/anthocab2/software-engineering-lab) — ongoing Python practice and small exercises.
-- [HBnB](https://github.com/anthocab2/holbertonschool-hbnb) — Flask REST API coursework.
-- [Higher Level Programming](https://github.com/anthocab2/holbertonschool-higher_level_programming) · [Web Back End](https://github.com/anthocab2/holbertonschool-web_back_end) — Python, SQL, JavaScript and backend coursework.
-- [Web Front End](https://github.com/anthocab2/holbertonschool-web_front_end) · [Binary Trees](https://github.com/anthocab2/holbertonschool-binary_trees) — additional academic work.
-
-## Technologies and approach
-
-Technologies used in my projects and training (continuing to strengthen these skills):
-
-**Python · Flask · REST APIs · SQL · SQLAlchemy · MongoDB · pytest · unittest · Git · Linux**
-
-I define the problem and acceptance criteria, break work into bounded tasks, and verify behavior through tests and review. I use ChatGPT and Codex for planning, implementation support, and debugging; I remain responsible for reviewing changes and checking results.
-
-**Holberton Coding School Puerto Rico** — Full-Stack Software Development, Software Engineering Intensive Program. Certificate of Achievement · November 2026.
-
-Open to **Junior Software Engineer / Python Backend Developer** opportunities.
+I use ChatGPT and Codex to plan, code and debug. I review changes and check behavior with tests.
