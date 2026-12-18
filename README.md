@@ -43,7 +43,14 @@ A project exploring continuity across AI-assisted research and development tasks
 
 **PEGazu — private research:** reproducible experiments and preserved negative results. No profitable strategy or trading system is claimed.
 
-[HBnB — Flask REST API coursework](https://github.com/anthocab2/holbertonschool-hbnb) · [Software Engineering Lab](https://github.com/anthocab2/software-engineering-lab)
+**[Girasol StockFlow](https://github.com/anthocab2/girasol-stockflow) — project planning:** an inventory workflow concept for hotel operations. Published documentation defines the MVP and validation goals; no running implementation or measured time savings is claimed.
+
+## Learning and coursework
+
+- [Software Engineering Lab](https://github.com/anthocab2/software-engineering-lab) — ongoing Python practice and small exercises.
+- [HBnB](https://github.com/anthocab2/holbertonschool-hbnb) — Flask REST API coursework.
+- [Higher Level Programming](https://github.com/anthocab2/holbertonschool-higher_level_programming) · [Web Back End](https://github.com/anthocab2/holbertonschool-web_back_end) — Python, SQL, JavaScript and backend coursework.
+- [Web Front End](https://github.com/anthocab2/holbertonschool-web_front_end) · [Binary Trees](https://github.com/anthocab2/holbertonschool-binary_trees) — additional academic work.
 
 ## Technologies and approach
 
